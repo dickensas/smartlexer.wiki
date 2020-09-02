@@ -48,3 +48,31 @@ This object is the previous ExpressionStatement
 **parent**
 
 This object is the parent object of the current object
+
+**Modifying the AST**
+
+`return eobj;`
+
+You can return any object in the format of standard EsTree Object as per ESPrima documentation<br/>
+**Example ESTree Object**
+
+```
+{
+	"type" : "Identifier",
+	"loc" : {
+		"source" : null,
+		"start" : {
+			"line" : 1,
+			"column" : 1
+		},
+		"end" : {
+			"line" : 1,
+			"column" : 8
+		}
+	},
+	"range" : [ 1, 8 ],
+	"name" : "include",
+	"typeAnnotation" : null,
+	"optional" : false
+}
+```
