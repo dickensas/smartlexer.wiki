@@ -2,7 +2,15 @@ Create a JavaScript file with below code
 
 ```
 var myarray = [];
-exports.listener = function(eobj) {  
+let end = function(flow, eobj) {
+	console.log("end callback")
+        return eobj;
+}
+let start = function(flow, eobj) {
+	console.log("start callback")
+	return eobj;
+}
+exports.listener = function(flow, eobj, prev, parent) {  
 
 	if(eobj.type == "SequenceExpression"){
 		//do something with SequenceExpression
@@ -28,3 +36,15 @@ Example command line
 ```
            node smartlexer.js myfile.c EmitListener.js
 ```
+
+**eobj**
+
+This object is your corrent walking object for each ExpressionStatement
+
+**prev**
+
+This object is the previous ExpressionStatement 
+
+**parent**
+
+This object is the parent object of the current object
