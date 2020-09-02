@@ -2,11 +2,11 @@ Create a JavaScript file with below code
 
 ```
 var myarray = [];
-let end = function(flow, eobj) {
+exports.end = function(flow, eobj) {
 	console.log("end callback")
         return eobj;
 }
-let start = function(flow, eobj) {
+exports.start = function(flow, eobj) {
 	console.log("start callback")
 	return eobj;
 }
