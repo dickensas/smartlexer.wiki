@@ -49,6 +49,23 @@ This object is the previous ExpressionStatement
 
 This object is the parent object of the current object
 
+**flow**
+
+The flow parser instance, if you want to parse your own piece of code and attach to the AST
+
+**exports.end**
+
+Will be invoked once the traversing is completed
+
+**exports.start**
+
+Will be invoked once before the traversing starts
+
+**exports.listener**
+
+Will be invoked for each ExpressionStatement instance of the AST
+
+
 **Modifying the AST**
 
 `return eobj;`
